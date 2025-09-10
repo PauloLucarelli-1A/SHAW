@@ -1,0 +1,4 @@
+t = int(input("Digite a quantidade de pessoas que clicaram no 3ºlink "))
+segundo = 2 * t
+primeiro = 2 * segundo
+print(f"A quantidade de pessoas que acessaram o 1ºlink é:", primeiro)
